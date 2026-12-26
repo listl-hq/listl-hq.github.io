@@ -1,0 +1,1 @@
+var e=(e,t)=>window.atriya?.track(e,t);export{e as t};
